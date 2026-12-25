@@ -98,8 +98,6 @@ wallpaper next     # draw a new one from the palette
 wallpaper reset    # back to the palette's own wallpaper
 ```
 
-If you installed before December 26, run `git pull` and `./install.sh` to get the `wallpaper` command.
-
 ## Bar rendering
 
 The bar uses software rendering because it works everywhere. For the GPU, run `ATHENA_GPU=1 scripts/bar.sh`.
