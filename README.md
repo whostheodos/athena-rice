@@ -7,7 +7,7 @@ My Hyprland setup, cleaned up so you can start from it. Greek numerals for works
 - Bar, launcher, control centre and volume popup in Quickshell
 - Wi-Fi, bluetooth, sound, brightness and a pomodoro timer in the control centre
 - One JSON file for each palette. It colours Hyprland, kitty, GTK, Qt, btop, notifications, the lock screen and the wallpaper
-- The wallpapers are drawn by a Python script, so they match the palette
+- The wallpapers are drawn by a Python script, so they match the palette. You can [use your own picture](#wallpaper) too
 - Hyprland config in Lua, one short file per topic
 
 | Bronze Aegis | Marble Dawn |
@@ -17,6 +17,8 @@ My Hyprland setup, cleaned up so you can start from it. Greek numerals for works
 | Launcher | Control centre |
 | --- | --- |
 | ![The launcher with a list of apps](docs/launcher.png) | ![The control centre open on the right](docs/control.png) |
+
+I wrote a longer guide on my site: [My Hyprland rice, and how to set it up](https://theodosdev.com/blog/my-hyprland-rice-and-how-to-set-it-up/).
 
 ## Install
 
@@ -70,6 +72,7 @@ Caps Lock is Escape. You can change that in `hypr/modules/input.lua`.
 | Keybinds, default apps | `hypr/modules/binds.lua` |
 | Gaps, borders, blur | `hypr/modules/look.lua` |
 | Colours | `palette/*.json` |
+| Wallpaper | `wallpaper ~/Pictures/cat.jpg`, see [below](#wallpaper) |
 | Bar | `quickshell/components/Bar.qml` |
 
 Hyprland and the bar reload when you save. After changing a palette, run `theme` with its name:
