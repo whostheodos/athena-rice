@@ -40,7 +40,7 @@ PanelWindow {
 
     Image {
         anchors.fill: parent
-        source: root.wallpaperPath.length > 0 ? "file://" + root.wallpaperPath : ""
+        source: root.wallpaperPath.length > 0 ? "file://" + root.wallpaperPath.split("/").map(encodeURIComponent).join("/") : ""
         fillMode: Image.PreserveAspectCrop
         asynchronous: true
         cache: false

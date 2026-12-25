@@ -724,7 +724,9 @@ def main():
         os.remove(os.path.join(STATE, "wallpaper.png"))
     except FileNotFoundError:
         pass
-    write(os.path.join(STATE, "wallpaper.path"), wp + "\n")
+    # wallpaper.sh sets it at the end of a switch, your own picture stays
+    if not os.path.exists(os.path.join(STATE, "wallpaper.custom")):
+        write(os.path.join(STATE, "wallpaper.path"), wp + "\n")
 
     write(os.path.join(CONFIG, "hypr", "athena-theme.lua"),
           f'return {{ id = "{theme_id}", name = "{pal["name"]}", '

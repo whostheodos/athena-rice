@@ -30,7 +30,7 @@ sudo dnf install -y \
     btop fastfetch cava \
     dolphin firefox kcalc \
     papirus-icon-theme adw-gtk3-theme qt6ct \
-    curl unzip
+    qt6-qtimageformats file curl unzip
 
 say "fonts"
 FONT_DIR="$HOME/.local/share/fonts"

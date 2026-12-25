@@ -33,6 +33,7 @@ if [ ! -f "$REPO/palette/$TARGET.json" ]; then
 fi
 
 python3 "$REPO/palette/gen.py" "$TARGET"
+"$REPO/scripts/wallpaper.sh" restore
 
 MODE=$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1]))["mode"])' "$STATE/theme.json")
 GTK=$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1]))["gtk_theme"])' "$STATE/theme.json")

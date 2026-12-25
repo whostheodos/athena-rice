@@ -2,7 +2,7 @@
 # Link the configs into ~/.config and apply a palette.
 # Files that are already there get moved to a backup first.
 #
-#     ./install.sh            # default theme: athena-night
+#     ./install.sh            # keeps your palette, athena-night the first time
 #     ./install.sh marble-dawn
 set -euo pipefail
 
@@ -10,7 +10,7 @@ REPO="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
 CONFIG="${XDG_CONFIG_HOME:-$HOME/.config}"
 STATE="${XDG_STATE_HOME:-$HOME/.local/state}/athena"
 BIN="${XDG_BIN_HOME:-$HOME/.local/bin}"
-THEME="${1:-athena-night}"
+THEME="${1:-$("$REPO/scripts/theme.sh" current)}"
 STAMP="$(date +%Y%m%d-%H%M%S)"
 BACKUP="$STATE/backup/$STAMP"
 
@@ -53,6 +53,7 @@ link "$CONFIG/kitty/kitty.conf"    "$REPO/kitty/kitty.conf"
 link "$CONFIG/wofi/config"         "$REPO/wofi/config"
 link "$CONFIG/quickshell/athena"   "$REPO/quickshell"
 link "$BIN/theme"                  "$REPO/scripts/theme.sh"
+link "$BIN/wallpaper"              "$REPO/scripts/wallpaper.sh"
 
 # these get written by `theme`, so back up the originals once
 if [ "$FIRST_RUN" = 1 ]; then

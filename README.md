@@ -55,7 +55,7 @@ Log out and pick Hyprland at the login screen.
 | `SUPER + SHIFT + R` | record the screen, again to stop |
 | `SUPER + SHIFT + V` | clipboard history |
 | `SUPER + SHIFT + T` | next palette |
-| `SUPER + SHIFT + W` | new wallpaper |
+| `SUPER + SHIFT + W` | choose a wallpaper |
 | `SUPER + Escape` | lock |
 | `SUPER + SHIFT + E` | power menu |
 
@@ -80,11 +80,30 @@ theme bronze-aegis    # or athena-night, marble-dawn, cycle
 
 To make your own palette, copy one of the JSON files, change `id`, `name`, `short` and the colours, and add the id to `THEMES` in `scripts/theme.sh`.
 
+## Wallpaper
+
+Use your own picture (png, jpg or webp):
+
+```bash
+wallpaper ~/Pictures/cat.jpg
+```
+
+It stays when you change the palette, and the lock screen uses it too. Pictures in `~/Pictures/Wallpapers` also show up in the `SUPER + SHIFT + W` menu.
+
+```bash
+wallpaper next     # draw a new one from the palette
+wallpaper reset    # back to the palette's own wallpaper
+```
+
+If you installed before December 26, run `git pull` and `./install.sh` to get the `wallpaper` command.
+
+## Bar rendering
+
 The bar uses software rendering because it works everywhere. For the GPU, run `ATHENA_GPU=1 scripts/bar.sh`.
 
 ## Uninstall
 
-Delete the links in `~/.config/hypr`, `~/.config/kitty`, `~/.config/wofi`, `~/.config/quickshell/athena` and `~/.local/bin/theme`, then move your files back from the backup folder.
+Delete the links in `~/.config/hypr`, `~/.config/kitty`, `~/.config/wofi`, `~/.config/quickshell/athena`, `~/.local/bin/theme` and `~/.local/bin/wallpaper`, then move your files back from the backup folder.
 
 ## License
 
