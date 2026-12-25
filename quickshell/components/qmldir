@@ -1,0 +1,10 @@
+singleton Theme 1.0 Theme.qml
+singleton StudyStore 1.0 StudyStore.qml
+singleton KeepAwake 1.0 KeepAwake.qml
+Bar 1.0 Bar.qml
+Wallpaper 1.0 Wallpaper.qml
+PanelLabel 1.0 PanelLabel.qml
+PanelButton 1.0 PanelButton.qml
+AthenaSlider 1.0 AthenaSlider.qml
+TrayMenu 1.0 TrayMenu.qml
+TrayMenuList 1.0 TrayMenuList.qml

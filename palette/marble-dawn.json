@@ -1,0 +1,34 @@
+{
+  "id": "marble-dawn",
+  "name": "Marble Dawn",
+  "short": "dawn",
+  "mode": "light",
+  "gtk_theme": "adw-gtk3",
+  "icons": "Papirus",
+  "color_scheme": "prefer-light",
+  "cursor": "Adwaita",
+  "colors": {
+    "bg0": "#F4EFE5",
+    "bg1": "#FBF7EF",
+    "bg2": "#E7DDCB",
+    "bg3": "#DCD0BA",
+    "border": "#CDC0A9",
+    "muted": "#665C4F",
+    "fg": "#2A241D",
+    "fg_bright": "#14100B",
+    "gold": "#7A5930",
+    "gold_hi": "#6E5230",
+    "olive": "#5F6B3B",
+    "aegean": "#3E6B7E",
+    "urgent": "#A8453A",
+    "on_accent": "#FBF7EF",
+    "shadow": "#B9AB93"
+  },
+  "ansi": {
+    "red": "#B2382B",
+    "green": "#4A7526",
+    "blue": "#47589A",
+    "magenta": "#86507A",
+    "cyan": "#2F7078"
+  }
+}

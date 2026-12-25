@@ -1,0 +1,34 @@
+{
+  "id": "bronze-aegis",
+  "name": "Bronze Aegis",
+  "short": "bronze",
+  "mode": "dark",
+  "gtk_theme": "adw-gtk3-dark",
+  "icons": "Papirus-Dark",
+  "color_scheme": "prefer-dark",
+  "cursor": "Adwaita",
+  "colors": {
+    "bg0": "#12100D",
+    "bg1": "#1A1611",
+    "bg2": "#251F18",
+    "bg3": "#322A21",
+    "border": "#3A3127",
+    "muted": "#7A6B57",
+    "fg": "#E8DCC8",
+    "fg_bright": "#F4EBDA",
+    "gold": "#C79A52",
+    "gold_hi": "#E3BE7A",
+    "olive": "#8A9A5B",
+    "aegean": "#57808C",
+    "urgent": "#D0685A",
+    "on_accent": "#12100D",
+    "shadow": "#080604"
+  },
+  "ansi": {
+    "red": "#DC5F4C",
+    "green": "#97B24A",
+    "blue": "#7C8FBC",
+    "magenta": "#B5839A",
+    "cyan": "#6C9DA6"
+  }
+}

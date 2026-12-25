@@ -1,0 +1,34 @@
+{
+  "id": "athena-night",
+  "name": "Athena Night",
+  "short": "night",
+  "mode": "dark",
+  "gtk_theme": "adw-gtk3-dark",
+  "icons": "Papirus-Dark",
+  "color_scheme": "prefer-dark",
+  "cursor": "Adwaita",
+  "colors": {
+    "bg0": "#0B1116",
+    "bg1": "#111A21",
+    "bg2": "#1A252E",
+    "bg3": "#243441",
+    "border": "#2A3A45",
+    "muted": "#5B6E7A",
+    "fg": "#EDE6D6",
+    "fg_bright": "#F7F1E3",
+    "gold": "#D8B26A",
+    "gold_hi": "#F0D294",
+    "olive": "#A3B18A",
+    "aegean": "#5FA8C0",
+    "urgent": "#C9705A",
+    "on_accent": "#0B1116",
+    "shadow": "#05080B"
+  },
+  "ansi": {
+    "red": "#DE6450",
+    "green": "#8CC265",
+    "blue": "#7391CC",
+    "magenta": "#B98BB0",
+    "cyan": "#5FA8C0"
+  }
+}

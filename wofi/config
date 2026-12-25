@@ -1,0 +1,19 @@
+# Athena · wofi launcher
+show=drun
+prompt=ΑΘΗΝΑ
+prompt_font=Inter 12
+font=Inter 11
+width=540
+height=400
+location=center
+anchor=center
+allow_images=true
+image_size=24
+image_border_radius=6
+insensitive=true
+filter_rate=80
+matching=fuzzy
+sort_order=default
+hide_scroll=true
+no_actions=true
+term=kitty
